@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 25,
+  "dataVersion": 26,
   "minAppVersionCode": 7,
   "minProductCount": 1000,
-  "productCount": 1422,
-  "photoCount": 1458,
-  "sha256": "1aac0644e92b5c35e5ae4cad67c0d0e00fba5b4236f94ce342181e5a4277cfb4",
-  "size": 1241088,
+  "productCount": 1527,
+  "photoCount": 1714,
+  "sha256": "34a501fc698a88052f4c493412857b94916f6b65bf104f2c0aabf5cac5abbd4b",
+  "size": 1335296,
   "format": "sqlite",
   "url": "https://raw.githubusercontent.com/Freon717/ae69-catalog-data/main/catalog.db",
-  "updatedAt": "2026-10-16T08:29:46Z",
-  "notes": "Каталог 25: добавлены 4496 и компонент 4066; внесён состав имитатора сигнализации.",
+  "updatedAt": "2026-10-19T13:01:27Z",
+  "notes": "Каталог 26: добавлены 70 позиций с составами и фото; добавлены 35 карточек комплектующих.",
   "jsonUrl": "https://raw.githubusercontent.com/Freon717/ae69-catalog-data/main/catalog.json",
-  "jsonSha256": "61b4d1c544972da36b5cad3d71ffbc9654f83183209b60845b49009c3f023492",
-  "jsonSize": 661075
+  "jsonSha256": "5a9edf69d06a34d52a9691b1b260b7cce5afba8174ae85ff7040fbe2991bfc1d",
+  "jsonSize": 710888
 }
