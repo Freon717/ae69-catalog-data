@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 26,
+  "dataVersion": 27,
   "minAppVersionCode": 7,
   "minProductCount": 1000,
   "productCount": 1527,
   "photoCount": 1714,
-  "sha256": "34a501fc698a88052f4c493412857b94916f6b65bf104f2c0aabf5cac5abbd4b",
+  "sha256": "2ab30e8eb6ae6e528e45f62ba6a7722eb8e757c03a48b7d0dfa17d03fec4cbcd",
   "size": 1335296,
   "format": "sqlite",
   "url": "https://raw.githubusercontent.com/Freon717/ae69-catalog-data/main/catalog.db",
-  "updatedAt": "2026-10-19T13:01:27Z",
-  "notes": "Каталог 26: добавлены 70 позиций с составами и фото; добавлены 35 карточек комплектующих.",
+  "updatedAt": "2026-10-21T11:42:25Z",
+  "notes": "Каталог 27: добавлены 29 составов; исправлены единицы количества у 315 составов.",
   "jsonUrl": "https://raw.githubusercontent.com/Freon717/ae69-catalog-data/main/catalog.json",
-  "jsonSha256": "5a9edf69d06a34d52a9691b1b260b7cce5afba8174ae85ff7040fbe2991bfc1d",
-  "jsonSize": 710888
+  "jsonSha256": "625644593eb24f2366ad67abd571bc5f97b8a296c320f094f777e13205829549",
+  "jsonSize": 711787
 }
