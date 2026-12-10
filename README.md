@@ -8,3 +8,12 @@
 когда номер `dataVersion` в манифесте становится больше, чем на устройстве.
 
 Сотрудникам ничего обновлять не нужно.
+
+## Выпуск
+
+1. Собрать `catalog.db` (`tools/prepare_data.py` приложения) и `catalog.json`, поднять `dataVersion`.
+2. Сначала закоммитить файлы, затем манифест: в `url` и `jsonUrl` — ссылки на коммит с файлами
+   (`https://raw.githubusercontent.com/Freon717/ae69-catalog-data/<коммит>/catalog.db`), чтобы кэш CDN не отдал
+   старый файл под новым манифестом.
+3. `python3 check-release.py` — до публикации; `python3 check-release.py --remote` — после.
+
